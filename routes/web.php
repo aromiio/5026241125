@@ -41,4 +41,11 @@ Route::get('biodata', [DosenController::class, 'biodata']);
 //route CRUD
 Route::get('/pegawai', [PegawaiController::class, 'index']);
 Route::get('/pegawai', [PegawaiDBController::class, 'index']);
-Route::get('/pegawai/cari', [PegawaiDBController::class, 'cari']);
+Route::get('/pegawaicari', [PegawaiDBController::class, 'cari']);
+
+//crud tabel pegawai
+Route::get('/pegawaitambah', [PegawaiDBController::class, 'tambah']);
+Route::post('/pegawaistore', [PegawaiDBController::class, 'store']);
+Route::get('/pegawaiedit/{id}', [PegawaiDBController::class, 'edit']);
+Route::post('/pegawai/update', [PegawaiDBController::class, 'update']);
+Route::get('/pegawai/hapus/{id}', [PegawaiDBController::class, 'hapus']);
