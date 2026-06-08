@@ -5,6 +5,8 @@ use App\Http\Controllers\DosenController;
 use App\Http\Controllers\PegawaiController;
 use App\Http\Controllers\PegawaiDBController;
 
+use App\Http\Controllers\NilaiKuliahController;
+
 Route::get('/', function () {
     return view('welcome');
 });
@@ -49,3 +51,9 @@ Route::post('/pegawaistore', [PegawaiDBController::class, 'store']);
 Route::get('/pegawaiedit/{id}', [PegawaiDBController::class, 'edit']);
 Route::post('/pegawai/update', [PegawaiDBController::class, 'update']);
 Route::get('/pegawai/hapus/{id}', [PegawaiDBController::class, 'hapus']);
+
+
+//Latihan
+Route::get('/nilaikuliah', [NilaiKuliahController::class, 'index']);
+Route::get('/nilaikuliahtambah', [NilaiKuliahController::class, 'tambah']);
+Route::post('/nilaikuliahsimpan', [NilaiKuliahController::class, 'simpan']);
