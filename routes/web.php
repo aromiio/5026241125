@@ -4,8 +4,8 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\DosenController;
 use App\Http\Controllers\PegawaiController;
 use App\Http\Controllers\PegawaiDBController;
-
 use App\Http\Controllers\NilaiKuliahController;
+use App\Http\Controllers\KeranjangController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -53,7 +53,13 @@ Route::post('/pegawai/update', [PegawaiDBController::class, 'update']);
 Route::get('/pegawai/hapus/{id}', [PegawaiDBController::class, 'hapus']);
 
 
-//Latihan
+//crud nilai kuliah
 Route::get('/nilaikuliah', [NilaiKuliahController::class, 'index']);
 Route::get('/nilaikuliahtambah', [NilaiKuliahController::class, 'tambah']);
 Route::post('/nilaikuliahsimpan', [NilaiKuliahController::class, 'simpan']);
+
+//crud keranjang
+Route::get('/keranjangbelanja', [KeranjangController::class, 'indexKeranjang']);
+Route::get('/tambahKeranjang', [KeranjangController::class, 'tambahKeranjang']);
+Route::get('/hapusKeranjang/{id_keranjang}', [KeranjangController::class, 'hapusKeranjang']);
+Route::post('/storeKeranjang', [KeranjangController::class, 'storeKeranjang']);
