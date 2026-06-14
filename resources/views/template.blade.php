@@ -24,13 +24,13 @@
                         <a class="nav-link active" href="/pegawai">Pegawai</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="/meja">Meja</a>
-                    </li>
-                    <li class="nav-item">
                         <a class="nav-link" href="/nilaikuliah">Latihan E5</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="/keranjangbelanja">Latihan D4</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/tumbuhan">Pra EAS</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#">EAS</a>

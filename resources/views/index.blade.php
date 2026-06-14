@@ -37,9 +37,9 @@
                 </tr>
             @endforeach
         </table>
-		<div style="margin:20px 0">
+		<ul class="pagination justify-content-center" style="margin:20px 0">
             {{ $pegawai->links() }}
-        </div>
+        </ul>
 
         <br>
 

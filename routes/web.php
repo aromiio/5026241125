@@ -6,6 +6,7 @@ use App\Http\Controllers\PegawaiController;
 use App\Http\Controllers\PegawaiDBController;
 use App\Http\Controllers\NilaiKuliahController;
 use App\Http\Controllers\KeranjangController;
+use App\Http\Controllers\TumbuhanController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -63,3 +64,13 @@ Route::get('/keranjangbelanja', [KeranjangController::class, 'indexKeranjang']);
 Route::get('/tambahKeranjang', [KeranjangController::class, 'tambahKeranjang']);
 Route::get('/hapusKeranjang/{id_keranjang}', [KeranjangController::class, 'hapusKeranjang']);
 Route::post('/storeKeranjang', [KeranjangController::class, 'storeKeranjang']);
+
+//crud tumbuhan
+Route::get('/tumbuhan', [TumbuhanController::class, 'indexTumbuhan']);
+Route::get('/tumbuhan_tambah', [TumbuhanController::class, 'tambahTumbuhan']);
+Route::get('/tumbuhan_cari', [TumbuhanController::class, 'cariTumbuhan']);
+Route::get('/tumbuhan_edit/{id}', [TumbuhanController::class, 'editTumbuhan']);
+Route::get('/tumbuhan_hapus/{id}', [TumbuhanController::class, 'hapusTumbuhan']);
+Route::post('/tumbuhan_store', [TumbuhanController::class, 'storeTumbuhan']);
+Route::post('/tumbuhan_update', [TumbuhanController::class, 'updateTumbuhan']);
+
