@@ -8,6 +8,7 @@ use App\Http\Controllers\NilaiKuliahController;
 use App\Http\Controllers\KeranjangController;
 use App\Http\Controllers\TumbuhanController;
 use App\Http\Controllers\SiswaController;
+use App\Http\Controllers\GajiController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -82,6 +83,11 @@ Route::post('/siswa', [SiswaController::class, 'store'])->name('siswa.store');
 Route::get('/siswa/{nrp}/edit', [SiswaController::class, 'edit'])->name('siswa.edit');
 Route::put('/siswa/{nrp}', [SiswaController::class, 'update'])->name('siswa.update');
 Route::delete('/siswa/{nrp}', [SiswaController::class, 'destroy'])->name('siswa.destroy');
+
+//crud eas
+Route::get('/eas', [GajiController::class, 'indexGaji']);
+Route::get('/gaji_tambah', [GajiController::class, 'tambahGaji']);
+Route::post('/gaji_store', [GajiController::class, 'storeGaji']);
 
 
 
